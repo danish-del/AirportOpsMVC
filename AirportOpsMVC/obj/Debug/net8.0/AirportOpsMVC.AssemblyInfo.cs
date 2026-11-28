@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AirportOpsMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6cdaae6e3162d82ffe1c32540ae3e6d273b2b85b")]
 [assembly: System.Reflection.AssemblyProductAttribute("AirportOpsMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AirportOpsMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

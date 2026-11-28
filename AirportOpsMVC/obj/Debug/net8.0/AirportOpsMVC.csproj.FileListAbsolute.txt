@@ -142,3 +142,4 @@ C:\Danish\AirportOpsMVC\AirportOpsMVC\obj\Debug\net8.0\refint\AirportOpsMVC.dll
 C:\Danish\AirportOpsMVC\AirportOpsMVC\obj\Debug\net8.0\AirportOpsMVC.pdb
 C:\Danish\AirportOpsMVC\AirportOpsMVC\obj\Debug\net8.0\AirportOpsMVC.genruntimeconfig.cache
 C:\Danish\AirportOpsMVC\AirportOpsMVC\obj\Debug\net8.0\ref\AirportOpsMVC.dll
+C:\Danish\AirportOpsMVC\AirportOpsMVC\obj\Debug\net8.0\AirportOpsMVC.sourcelink.json

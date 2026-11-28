@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="AirportOpsMVC.Test/AirportOpsMVC.Test.csproj" Id="7efb5078-6834-403b-90eb-ef6350539e2f" />
   <Project Path="AirportOpsMVC/AirportOpsMVC.csproj" />
 </Solution>

@@ -1,11 +1,9 @@
 ﻿using AirportOpsMVC.Interface;
 using AirportOpsMVC.Models;
-using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace AirportOpsMVC.Controllers
 {
-    [Authorize]
     public class DashboardController : Controller
     {
         private readonly IGenericRepository<Airline> _airlineRepo;
